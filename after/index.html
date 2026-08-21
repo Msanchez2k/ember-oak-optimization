@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Ember & Oak — wood-fired, seasonal cooking. Reserve a table online." />
+    <title>Ember & Oak Restaurant</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="preload" as="image" href="assets/img/hero.webp" fetchpriority="high" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="container nav">
+        <a class="brand" href="#">Ember &amp; Oak</a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#reserve">Reserve</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <header class="hero">
+      <img
+        src="assets/img/hero.webp"
+        alt="Ember & Oak dining room"
+        width="1600"
+        height="1066"
+        fetchpriority="high"
+        class="hero-img"
+      />
+      <div class="hero-overlay">
+        <h1>Ember &amp; Oak</h1>
+        <p>Wood-fired cooking, seasonal ingredients, downtown since 2014.</p>
+        <a href="#reserve" class="btn">Reserve a table</a>
+      </div>
+    </header>
+
+    <section id="menu" class="container menu-section">
+      <h2>From the menu</h2>
+      <div class="menu-grid">
+        <article>
+          <img src="assets/img/dish1.webp" alt="Roasted heirloom vegetable plate" width="700" height="466" loading="lazy" />
+          <h3>Roasted Heirloom Plate</h3>
+          <p>Seasonal vegetables, whipped ricotta, hazelnut oil.</p>
+        </article>
+        <article>
+          <img src="assets/img/dish2.webp" alt="Wood-fired ribeye steak" width="700" height="467" loading="lazy" />
+          <h3>Wood-Fired Ribeye</h3>
+          <p>Bone-in ribeye, charred scallion, red wine jus.</p>
+        </article>
+        <article>
+          <img src="assets/img/dish3.webp" alt="Citrus tart dessert" width="700" height="467" loading="lazy" />
+          <h3>Citrus Tart</h3>
+          <p>Blood orange curd, almond crust, torched meringue.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="container about-grid">
+        <img src="assets/img/chef.webp" alt="Chef plating a dish in the kitchen" width="900" height="1386" loading="lazy" />
+        <div>
+          <h2>Our kitchen</h2>
+          <p>
+            Ember &amp; Oak has been serving wood-fired, seasonal dishes since 2014. Every plate starts with
+            ingredients from local farms, cooked over an open flame the way it's been done for generations.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="reserve" class="reserve-section">
+      <div class="container">
+        <h2>Reserve a table</h2>
+        <form class="reserve-form">
+          <input type="text" placeholder="Full name" required />
+          <input type="email" placeholder="Email" required />
+          <input type="date" required />
+          <button type="submit" class="btn">Request reservation</button>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container">
+        <p>&copy; 2026 Ember &amp; Oak. All rights reserved. Portfolio demo — fictional business.</p>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Inter:wght@400;600&display=block');
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #2b2320;
+  margin: 0;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+.hero {
+  height: 640px;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.hero-overlay {
+  background: rgba(0, 0, 0, 0.45);
+  padding: 60px 40px;
+  border-radius: 4px;
+  color: #fff;
+}
+
+.hero-overlay h1 {
+  font-size: 3.2rem;
+  margin-bottom: 16px;
+}
+
+.hero-overlay p {
+  font-size: 1.2rem;
+  margin-bottom: 28px;
+}
+
+.menu-section {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.menu-section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 48px;
+}
+
+.dish-img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+.about-section {
+  background: #f6f1ea;
+  padding: 80px 0;
+}
+
+.chef-img {
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+.about-section h2 {
+  font-size: 2.2rem;
+  margin-bottom: 20px;
+}
+
+.about-section p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.reserve-section {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.reserve-form {
+  max-width: 420px;
+  margin: 32px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.footer {
+  background: #2b2320;
+  color: #cfc6bd;
+  padding: 24px 0;
+  text-align: center;
+  font-size: 0.85rem;
+}

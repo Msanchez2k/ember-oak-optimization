@@ -1,0 +1,10 @@
+{
+  "name": "ember-oak-optimization-case-study",
+  "version": "1.0.0",
+  "description": "Before/after performance optimization case study — same restaurant landing page, unoptimized vs optimized, measured with Lighthouse.",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "sharp": "^0.35.3"
+  }
+}
