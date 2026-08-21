@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ember & Oak — Performance Case Study</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        font-family: 'Segoe UI', system-ui, sans-serif;
+        background: #16130f;
+        color: #f3ede4;
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+      }
+      .card {
+        max-width: 720px;
+        text-align: center;
+      }
+      h1 {
+        font-size: 2rem;
+        margin-bottom: 8px;
+      }
+      p.subtitle {
+        color: #b8ac9c;
+        margin-bottom: 40px;
+      }
+      .links {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+      a.link-card {
+        display: block;
+        padding: 28px 20px;
+        border-radius: 12px;
+        text-decoration: none;
+        color: inherit;
+        border: 1px solid #3a332b;
+        transition: transform 0.2s ease, border-color 0.2s ease;
+      }
+      a.link-card:hover {
+        transform: translateY(-4px);
+        border-color: #c9862a;
+      }
+      .link-card.before { background: #241d17; }
+      .link-card.after { background: #1c2b1f; }
+      .tag {
+        display: inline-block;
+        font-size: 0.72rem;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        padding: 4px 10px;
+        border-radius: 999px;
+        margin-bottom: 12px;
+        font-weight: 700;
+      }
+      .before .tag { background: #4a2a1f; color: #ff9f7a; }
+      .after .tag { background: #1f4a2a; color: #7affa0; }
+      .link-card h2 {
+        margin: 0 0 8px;
+        font-size: 1.2rem;
+      }
+      .link-card p {
+        margin: 0;
+        font-size: 0.85rem;
+        color: #b8ac9c;
+      }
+      .score {
+        font-size: 2.4rem;
+        font-weight: 700;
+        margin: 12px 0;
+      }
+      .before .score { color: #ff6b4a; }
+      .after .score { color: #4ade80; }
+      footer {
+        margin-top: 40px;
+        font-size: 0.8rem;
+        color: #7a6f60;
+      }
+      footer a { color: #c9862a; }
+      @media (max-width: 560px) {
+        .links { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <h1>Ember & Oak — Performance Case Study</h1>
+      <p class="subtitle">Same restaurant landing page. One version has real-world performance mistakes, the other fixes them. Measured with Lighthouse, not guessed.</p>
+
+      <div class="links">
+        <a class="link-card before" href="/before/">
+          <span class="tag">Before</span>
+          <div class="score">38</div>
+          <h2>Unoptimized</h2>
+          <p>15.5 MB · LCP 82.9s · TBT 1560ms</p>
+        </a>
+        <a class="link-card after" href="/after/">
+          <span class="tag">After</span>
+          <div class="score">84</div>
+          <h2>Optimized</h2>
+          <p>449 KB · LCP 3.6s · TBT 0ms</p>
+        </a>
+      </div>
+
+      <footer>
+        Full write-up and Lighthouse reports on <a href="https://github.com/Msanchez2k/ember-oak-optimization" target="_blank" rel="noopener noreferrer">GitHub</a>.
+      </footer>
+    </div>
+  </body>
+</html>
